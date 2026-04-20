@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+README.md
+# Environnement virtuel
+venv/
+.env
+
+# VS Code
+.vscode/
