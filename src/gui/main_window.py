@@ -33,7 +33,7 @@ class MainWindow(tk.Tk):
     - Controller : méthodes _on_* + boucle d'animation
     """
 
-    APP_TITLE = "Recherche Opérationnelle — Algorithme de Dijkstra"
+    APP_TITLE = "Projet R.O"
 
     def __init__(self) -> None:
         super().__init__()
@@ -83,7 +83,7 @@ class MainWindow(tk.Tk):
 
         tk.Label(
             header,
-            text="ALGORITHME DE DIJKSTRA  —  PROJET SCOLAIRE",
+            text="DIJKSTRA",
             bg=Colors.BG_PANEL, fg=Colors.TEXT_SECONDARY,
             font=(Fonts.FAMILY_MAIN, Fonts.SIZE_HEADER),
         ).pack(side=tk.LEFT, pady=12)

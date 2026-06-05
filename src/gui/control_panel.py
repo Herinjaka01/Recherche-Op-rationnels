@@ -172,7 +172,9 @@ class ControlPanel(tk.Frame):
         # Mode : Ajouter Noeud
         self._label("Nom du Noeud")
         self._entry(self._node_name_var, "Ex : A")
-        self._button("○  Ajouter Noeud", self._add_node_clicked)
+        self._button("Ajouter Noeud", self._add_node_clicked,
+            bg=Colors.SUCCESS,
+            )
 
         # Mode : Ajouter Arête
         self._label("Source de l'Arête")
@@ -181,11 +183,14 @@ class ControlPanel(tk.Frame):
         self.dst_combo = self._combobox(self._edge_dst_var)
         self._label("Poids de l'Arête")
         self._entry(self._edge_weight_var)
-        self._button("╱  Ajouter Arête", self._add_edge_clicked)
+        self._button(
+            "Ajouter Arête", self._add_edge_clicked,
+            bg=Colors.WARNING,
+        )
 
         # Effacer
         self._button(
-            "🗑  Effacer le Graphe", self._clear_clicked,
+            "Effacer le Graphe", self._clear_clicked,
             bg=Colors.DANGER,
         )
 
